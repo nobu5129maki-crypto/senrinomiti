@@ -232,7 +232,7 @@ const BASE_SPOTS = [
   {
     id: 'himeji-castle',
     name: '姫路城',
-    aliases: ['姫路', '白鷺城', 'ひめじじょう', 'himeji castle'],
+    aliases: ['姫路', '白鷺城', 'ひめじじょう', 'himeji castle', '兵庫'],
     lat: 34.8394,
     lng: 134.6939,
     mode: 'japan',
@@ -245,7 +245,7 @@ const BASE_SPOTS = [
   {
     id: 'todaiji',
     name: '東大寺',
-    aliases: ['奈良大仏', '大仏殿', 'とうだいじ'],
+    aliases: ['奈良大仏', '大仏殿', 'とうだいじ', '奈良'],
     lat: 34.6889,
     lng: 135.8399,
     mode: 'japan',
@@ -271,7 +271,7 @@ const BASE_SPOTS = [
   {
     id: 'arashiyama',
     name: '嵐山',
-    aliases: ['渡月橋', 'あらしやま', '竹林の道'],
+    aliases: ['渡月橋', 'あらしやま', '竹林の道', '京都'],
     lat: 35.0094,
     lng: 135.6772,
     mode: 'japan',
@@ -479,7 +479,7 @@ const BASE_SPOTS = [
   {
     id: 'amanohashidate',
     name: '天橋立',
-    aliases: ['あまのはしだて', 'amanohashidate', '日本三景'],
+    aliases: ['あまのはしだて', 'amanohashidate', '日本三景', '京都'],
     lat: 35.5647,
     lng: 135.1878,
     mode: 'japan',

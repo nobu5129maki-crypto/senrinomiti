@@ -34,6 +34,13 @@ export const FAMOUS_SPOT_ENTRIES = [
   { id: 'kobe-kitano', name: '神戸異人館', lat: 34.6983, lng: 135.1869, mode: 'japan', img: 'kobeKitano', aliases: ['北野異人館', '神戸北野', 'きたの'] },
   { id: 'shirahige-shrine', name: '白鬚神社', lat: 35.2989, lng: 136.0139, mode: 'japan', img: 'shirahigeShrine', aliases: ['琵琶湖大鳥居', 'しらひげ'] },
 
+  // ── 日本：近畿（地図掲載の名所・新規） ──
+  { id: 'horyuji', name: '法隆寺', lat: 34.6147, lng: 135.7342, mode: 'japan', img: 'horyuji', aliases: ['ほうりゅうじ', '斑鳩寺', '奈良'], food: 'そうめん', desc: '世界最古の木造建築群・法隆寺に到着！' },
+  { id: 'enryakuji', name: '延暦寺', lat: 35.0706, lng: 135.8411, mode: 'japan', img: 'enryakuji', aliases: ['比叡山延暦寺', '比叡山', '滋賀'], food: '鮒ずし', desc: '比叡山・延暦寺に到着！' },
+  { id: 'odaigahara', name: '大台ヶ原', lat: 34.1100, lng: 136.0300, mode: 'japan', img: 'odaigahara', aliases: ['大台ヶ原山', 'おおだいがはら', '三重'], food: '松阪牛', desc: '霧の高原・大台ヶ原に到着！' },
+  { id: 'expo70-park', name: '万博記念公園', lat: 34.8095, lng: 135.5324, mode: 'japan', img: 'expo70Park', aliases: ['ばんぱくきねんこうえん', '太陽の塔', '大阪万博', '大阪'], food: 'たこ焼き', desc: '大阪万博の跡地・万博記念公園に到着！' },
+  { id: 'mozu-kofungun', name: '百舌鳥・古市古墳群', lat: 34.5639, lng: 135.4873, mode: 'japan', img: 'mozuKofun', aliases: ['大仙陵古墳', '仁徳天皇陵', '百舌鳥古墳群', '堺', '大阪'], food: 'たこ焼き', desc: '日本最大の古墳・百舌鳥古墳群に到着！' },
+
   // ── 日本：北海道・東北 ──
   { id: 'hakodate', name: '函館山', lat: 41.7575, lng: 140.7083, mode: 'japan', img: 'hakodate', aliases: ['函館', 'はこだて', '函館夜景', '百万ドルの夜景'] },
   { id: 'goryokaku', name: '五稜郭', lat: 41.7968, lng: 140.7569, mode: 'japan', img: 'goryokaku', aliases: ['五稜郭タワー', 'ごりょかく', '函館五稜郭'] },

@@ -9,7 +9,7 @@ export const MINOR_SPOT_ENTRIES = [
   // ── 日本：城・史跡 ──
   { id: 'matsumoto-castle', name: '松本城', lat: 36.2388, lng: 137.9689, mode: 'japan', img: 'matsumotoCastle', aliases: ['深志城', '松本'] },
   { id: 'hirosaki-castle', name: '弘前城', lat: 40.6075, lng: 140.4636, mode: 'japan', img: 'hirosakiCastle', aliases: ['弘前', '桜の城'] },
-  { id: 'hikone-castle', name: '彦根城', lat: 35.2764, lng: 136.2517, mode: 'japan', img: 'hikoneCastle', aliases: ['彦根', 'ひこね'] },
+  { id: 'hikone-castle', name: '彦根城', lat: 35.2764, lng: 136.2517, mode: 'japan', img: 'hikoneCastle', aliases: ['彦根', 'ひこね', '滋賀'] },
   { id: 'matsue-castle', name: '松江城', lat: 35.4753, lng: 133.0506, mode: 'japan', img: 'matsueCastle', aliases: ['松江', 'くろつる城'] },
   { id: 'marugame-castle', name: '丸亀城', lat: 34.2864, lng: 133.7997, mode: 'japan', img: 'marugameCastle', aliases: ['丸亀'] },
   { id: 'aizuwakamatsu-castle', name: '会津若松城', lat: 37.4878, lng: 139.9297, mode: 'japan', img: 'aizuwakamatsuCastle', aliases: ['鶴ヶ城', '会津', '若松城'] },
@@ -18,7 +18,7 @@ export const MINOR_SPOT_ENTRIES = [
   { id: 'uwajima-castle', name: '宇和島城', lat: 33.2236, lng: 132.5656, mode: 'japan', img: 'uwajimaCastle', aliases: ['宇和島'] },
 
   // ── 日本：寺社・宗教施設 ──
-  { id: 'ise-jingu', name: '伊勢神宮', lat: 34.4553, lng: 136.7258, mode: 'japan', img: 'iseJingu', aliases: ['伊勢', '内宮', 'いせじんぐう'] },
+  { id: 'ise-jingu', name: '伊勢神宮', lat: 34.4553, lng: 136.7258, mode: 'japan', img: 'iseJingu', aliases: ['伊勢', '内宮', 'いせじんぐう', '三重'] },
   { id: 'zenkoji', name: '善光寺', lat: 36.6616, lng: 138.1878, mode: 'japan', img: 'zenkoji', aliases: ['長野', 'ぜんこうじ'] },
   { id: 'chusonji', name: '中尊寺', lat: 39.0012, lng: 141.1132, mode: 'japan', img: 'chusonji', aliases: ['平泉', '金色堂', 'ちゅうそんじ'] },
   { id: 'motsuji', name: '毛越寺', lat: 38.9889, lng: 141.1133, mode: 'japan', img: 'motsuji', aliases: ['平泉', 'もつじ'] },
@@ -32,7 +32,7 @@ export const MINOR_SPOT_ENTRIES = [
   { id: 'daigoji', name: '醍醐寺', lat: 34.9511, lng: 135.8194, mode: 'japan', img: 'daigoji', aliases: ['京都', 'だいごじ'] },
   { id: 'byodoin', name: '平等院', lat: 34.8892, lng: 135.8078, mode: 'japan', img: 'byodoin', aliases: ['宇治', '鳳凰堂', 'びょうどういん'] },
   { id: 'kumano-hongu', name: '熊野本宮大社', lat: 33.8406, lng: 135.7736, mode: 'japan', img: 'kumanoHongu', aliases: ['熊野', '本宮', '大斎原'] },
-  { id: 'kumano-nachi', name: '熊野那智大社', lat: 33.6853, lng: 135.8900, mode: 'japan', img: 'kumanoNachi', aliases: ['那智', '那智の滝', '熊野'] },
+  { id: 'kumano-nachi', name: '熊野那智大社', lat: 33.6853, lng: 135.8900, mode: 'japan', img: 'kumanoNachi', aliases: ['那智', '那智の滝', '熊野', '和歌山'] },
   { id: 'dewa-sanzan', name: '出羽三山', lat: 38.7008, lng: 140.1017, mode: 'japan', img: 'dewaSanzan', aliases: ['羽黒山', '羽中山', '月山', '出羽'] },
   { id: 'risshakuji', name: '立石寺', lat: 38.3125, lng: 140.4375, mode: 'japan', img: 'risshakuji', aliases: ['山寺', 'りっしゃくじ', '宝珠山'] },
   { id: 'naritasan', name: '成田山新勝寺', lat: 35.7878, lng: 140.3183, mode: 'japan', img: 'naritasan', aliases: ['成田', '新勝寺', '成田山'] },
@@ -85,7 +85,7 @@ export const MINOR_SPOT_ENTRIES = [
   { id: 'beppu-onsen', name: '別府温泉', lat: 33.2794, lng: 131.4975, mode: 'japan', img: 'beppuOnsen', aliases: ['別府', '地獄めぐり', 'べっぷ', '大分'] },
   { id: 'yufuin', name: '由布院', lat: 33.2653, lng: 131.3839, mode: 'japan', img: 'yufuin', aliases: ['湯布院', 'ゆふいん', '金鱗湖', '大分'] },
   { id: 'dogo-onsen', name: '道後温泉', lat: 33.8517, lng: 132.7861, mode: 'japan', img: 'dogoOnsen', aliases: ['松山', 'どうご'] },
-  { id: 'arima-onsen', name: '有馬温泉', lat: 34.7994, lng: 135.2478, mode: 'japan', img: 'arimaOnsen', aliases: ['有馬', 'ありま'] },
+  { id: 'arima-onsen', name: '有馬温泉', lat: 34.7994, lng: 135.2478, mode: 'japan', img: 'arimaOnsen', aliases: ['有馬', 'ありま', '兵庫'] },
   { id: 'ikaho-onsen', name: '伊香保温泉', lat: 36.4933, lng: 138.9200, mode: 'japan', img: 'ikahoOnsen', aliases: ['伊香保', '石段', 'いかほ'] },
   { id: 'goshogawara-nebuta', name: 'ねぶたの家', lat: 40.8228, lng: 140.7472, mode: 'japan', img: 'goshogawaraNebuta', aliases: ['五所川原', '立佞武多'] },
   { id: 'karuizawa', name: '軽井沢', lat: 36.3483, lng: 138.6358, mode: 'japan', img: 'karuizawa', aliases: ['旧軽', '軽井沢プリンス', 'かるいざわ'] },
