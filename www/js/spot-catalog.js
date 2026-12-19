@@ -7,14 +7,14 @@
 
 export const MINOR_SPOT_ENTRIES = [
   // ── 日本：城・史跡 ──
-  { id: 'matsumoto-castle', name: '松本城', lat: 36.2388, lng: 137.9689, mode: 'japan', img: 'matsumotoCastle', aliases: ['深志城', '松本'] },
+  { id: 'matsumoto-castle', name: '松本城', lat: 36.2388, lng: 137.9689, mode: 'japan', img: 'matsumotoCastle', aliases: ['深志城', '松本', '長野'] },
   { id: 'hirosaki-castle', name: '弘前城', lat: 40.6075, lng: 140.4636, mode: 'japan', img: 'hirosakiCastle', aliases: ['弘前', '桜の城'] },
   { id: 'hikone-castle', name: '彦根城', lat: 35.2764, lng: 136.2517, mode: 'japan', img: 'hikoneCastle', aliases: ['彦根', 'ひこね', '滋賀'] },
   { id: 'matsue-castle', name: '松江城', lat: 35.4753, lng: 133.0506, mode: 'japan', img: 'matsueCastle', aliases: ['松江', 'くろつる城'] },
   { id: 'marugame-castle', name: '丸亀城', lat: 34.2864, lng: 133.7997, mode: 'japan', img: 'marugameCastle', aliases: ['丸亀'] },
   { id: 'aizuwakamatsu-castle', name: '会津若松城', lat: 37.4878, lng: 139.9297, mode: 'japan', img: 'aizuwakamatsuCastle', aliases: ['鶴ヶ城', '会津', '若松城'] },
   { id: 'takeda-castle', name: '竹田城', lat: 35.3003, lng: 134.8294, mode: 'japan', img: 'takedaCastle', aliases: ['天空の城', '竹田', '但馬'] },
-  { id: 'inuyama-castle', name: '犬山城', lat: 35.3882, lng: 136.9392, mode: 'japan', img: 'inuyamaCastle', aliases: ['犬山', '国宝犬山城'] },
+  { id: 'inuyama-castle', name: '犬山城', lat: 35.3882, lng: 136.9392, mode: 'japan', img: 'inuyamaCastle', aliases: ['犬山', '国宝犬山城', '愛知'] },
   { id: 'uwajima-castle', name: '宇和島城', lat: 33.2236, lng: 132.5656, mode: 'japan', img: 'uwajimaCastle', aliases: ['宇和島'] },
 
   // ── 日本：寺社・宗教施設 ──
@@ -62,7 +62,7 @@ export const MINOR_SPOT_ENTRIES = [
   { id: 'naruto-kaikyo', name: '鳴門海峡', lat: 34.2378, lng: 134.6528, mode: 'japan', img: 'narutoKaikyo', aliases: ['鳴門の渦潮', '大鳴門橋', 'なると'] },
   { id: 'tottori-sakyu', name: '鳥取砂丘', lat: 35.5406, lng: 134.2294, mode: 'japan', img: 'tottoriSakyu', aliases: ['鳥取', 'とっとりさきゅう'] },
   { id: 'akiyoshido', name: '秋芳洞', lat: 34.2267, lng: 131.3078, mode: 'japan', img: 'akiyoshido', aliases: ['秋吉台', 'あきよしどう', '山口'] },
-  { id: 'kurobe-dam', name: '黒部ダム', lat: 36.5656, lng: 137.6611, mode: 'japan', img: 'kurobeDam', aliases: ['黒部', '立山', 'くろべ'] },
+  { id: 'kurobe-dam', name: '黒部ダム', lat: 36.5656, lng: 137.6611, mode: 'japan', img: 'kurobeDam', aliases: ['黒部', '立山', 'くろべ', '富山'] },
   { id: 'kurobe-alpine', name: '立山黒部アルペンルート', lat: 36.5750, lng: 137.6167, mode: 'japan', img: 'kurobeAlpine', aliases: ['立山', '室堂', '雪の大谷'] },
   { id: 'okunikko-kegon', name: '華厳の滝', lat: 36.7378, lng: 139.5031, mode: 'japan', img: 'okunikkoKegon', aliases: ['奥日光', '中禅寺湖', 'けごん'] },
   { id: 'chuzenjiko', name: '中禅寺湖', lat: 36.7228, lng: 139.4847, mode: 'japan', img: 'chuzenjiko', aliases: ['奥日光', 'ちゅうぜんじこ'] },

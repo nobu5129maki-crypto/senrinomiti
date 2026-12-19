@@ -27,6 +27,16 @@ export const FAMOUS_SPOT_ENTRIES = [
   { id: 'hakone-ropeway', name: '大涌谷', lat: 35.2431, lng: 139.0197, mode: 'japan', img: 'hakoneRopeway', aliases: ['箱根', 'はこね', '箱根ロープウェイ', '黒たまご'] },
   { id: 'nikko-city', name: '日光', lat: 36.7500, lng: 139.6167, mode: 'japan', img: 'nikkoToshogu', aliases: ['にっこう', '日光市'] },
 
+  // ── 日本：中部（地図掲載の名所・新規） ──
+  { id: 'yahiko-jinja', name: '弥彦神社', lat: 37.7067, lng: 138.8260, mode: 'japan', img: 'yahikoJinja', aliases: ['彌彦神社', 'いやひこじんじゃ', '新潟'], food: 'お米', desc: '越後一の宮・弥彦神社に到着！' },
+  { id: 'sado-kinzan', name: '佐渡金山', lat: 38.0420, lng: 138.2591, mode: 'japan', img: 'sadoKinzan', aliases: ['佐渡金銀山', 'さどきんざん', '新潟'], food: 'お米', desc: '世界遺産・佐渡金山に到着！' },
+  { id: 'gokayama', name: '五箇山', lat: 36.4060, lng: 136.9300, mode: 'japan', img: 'gokayama', aliases: ['ごかやま', '合掌造り', '富山'], food: 'ますのすし', desc: '世界遺産・五箇山の合掌集落に到着！' },
+  { id: 'mikata-goko', name: '三方五湖', lat: 35.5722, lng: 135.8844, mode: 'japan', img: 'mikataGoko', aliases: ['みかたごこ', '福井'], food: '越前ガニ', desc: 'レインボーラインの三方五湖に到着！' },
+  { id: 'gero-onsen', name: '下呂温泉', lat: 35.8089, lng: 137.2436, mode: 'japan', img: 'geroOnsen', aliases: ['げろおんせん', '岐阜'], food: '飛騨牛', desc: '三名泉・下呂温泉に到着！' },
+  { id: 'lake-yamanaka', name: '山中湖', lat: 35.4167, lng: 138.8750, mode: 'japan', img: 'lakeYamanaka', aliases: ['やまなかこ', '富士五湖', '山梨'], food: 'ほうとう', desc: '富士五湖・山中湖に到着！' },
+  { id: 'hamana-ko', name: '浜名湖', lat: 34.7411, lng: 137.5697, mode: 'japan', img: 'hamanaKo', aliases: ['はまなこ', '静岡'], food: 'お茶', desc: 'うなぎの浜名湖に到着！' },
+  { id: 'atsuta-jingu', name: '熱田神宮', lat: 35.1274, lng: 136.9087, mode: 'japan', img: 'atsutaJingu', aliases: ['あつたじんぐう', '名古屋', '愛知'], food: 'ういろう', desc: '草薙剣の社・熱田神宮に到着！' },
+
   // ── 日本：関西・中部 ──
   { id: 'nijo-castle', name: '二条城', lat: 35.0142, lng: 135.7485, mode: 'japan', img: 'nijoCastle', aliases: ['二条', 'にじょうじょう', '京都二条城'] },
   { id: 'gion', name: '祇園', lat: 35.0037, lng: 135.7788, mode: 'japan', img: 'gion', aliases: ['花見小路', 'ぎおん', '京都祇園'] },

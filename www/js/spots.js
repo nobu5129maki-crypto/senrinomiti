@@ -63,7 +63,7 @@ const BASE_SPOTS = [
   {
     id: 'fuji',
     name: '富士山',
-    aliases: ['富士', 'mt fuji', 'mount fuji', '富士五湖', '五合目'],
+    aliases: ['富士', 'mt fuji', 'mount fuji', '富士五湖', '五合目', '山梨', '静岡'],
     lat: 35.3606255,
     lng: 138.7274404,
     mode: 'japan',
@@ -154,7 +154,7 @@ const BASE_SPOTS = [
   {
     id: 'kenrokuen',
     name: '兼六園',
-    aliases: ['金沢兼六園', 'けんろくえん'],
+    aliases: ['金沢兼六園', 'けんろくえん', '石川'],
     lat: 36.5620127,
     lng: 136.6626855,
     mode: 'japan',
@@ -284,7 +284,7 @@ const BASE_SPOTS = [
   {
     id: 'shirakawago',
     name: '白川郷',
-    aliases: ['白川郷合掌造り', 'しらかわごう', 'shirakawa-go'],
+    aliases: ['白川郷合掌造り', 'しらかわごう', 'shirakawa-go', '岐阜'],
     lat: 36.2578,
     lng: 136.9060,
     mode: 'japan',
