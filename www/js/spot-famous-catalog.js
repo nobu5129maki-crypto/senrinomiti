@@ -63,9 +63,14 @@ export const FAMOUS_SPOT_ENTRIES = [
   { id: 'mozu-kofungun', name: '百舌鳥・古市古墳群', lat: 34.5639, lng: 135.4873, mode: 'japan', img: 'mozuKofun', aliases: ['大仙陵古墳', '仁徳天皇陵', '百舌鳥古墳群', '堺', '大阪'], food: 'たこ焼き', desc: '日本最大の古墳・百舌鳥古墳群に到着！' },
 
   // ── 日本：北海道・東北 ──
-  { id: 'hakodate', name: '函館山', lat: 41.7575, lng: 140.7083, mode: 'japan', img: 'hakodate', aliases: ['函館', 'はこだて', '函館夜景', '百万ドルの夜景'] },
-  { id: 'goryokaku', name: '五稜郭', lat: 41.7968, lng: 140.7569, mode: 'japan', img: 'goryokaku', aliases: ['五稜郭タワー', 'ごりょかく', '函館五稜郭'] },
-  { id: 'otaru-canal', name: '小樽運河', lat: 43.1969, lng: 141.0020, mode: 'japan', img: 'otaruCanal', aliases: ['小樽', 'おたる'] },
+  { id: 'hakodate', name: '函館山', lat: 41.7575, lng: 140.7083, mode: 'japan', img: 'hakodate', aliases: ['函館', 'はこだて', '函館夜景', '百万ドルの夜景', '北海道'] },
+  { id: 'goryokaku', name: '五稜郭', lat: 41.7968, lng: 140.7569, mode: 'japan', img: 'goryokaku', aliases: ['五稜郭タワー', 'ごりょかく', '函館五稜郭', '五稜郭跡', '北海道'] },
+  { id: 'otaru-canal', name: '小樽運河', lat: 43.1969, lng: 141.0020, mode: 'japan', img: 'otaruCanal', aliases: ['小樽', 'おたる', '北海道'] },
+
+  // ── 日本：北海道（地図掲載の名所・新規） ──
+  { id: 'soya-misaki', name: '宗谷岬', lat: 45.5228, lng: 141.9364, mode: 'japan', img: 'soyaMisaki', aliases: ['そうやみさき', '日本最北端', '稚内', '北海道'], food: '牛乳', desc: '日本最北端の岬・宗谷岬に到着！' },
+  { id: 'kushiro-shitsugen', name: '釧路湿原', lat: 43.1080, lng: 144.4010, mode: 'japan', img: 'kushiroShitsugen', aliases: ['くしろしつげん', '釧路', '北海道'], food: 'イクラ', desc: '丹頂鶴の釧路湿原に到着！' },
+  { id: 'asahi-dake', name: '旭岳', lat: 43.6636, lng: 142.8542, mode: 'japan', img: 'asahiDake', aliases: ['あさひだけ', '大雪山', '北海道'], food: '牛乳', desc: '北海道最高峰・旭岳に到着！' },
   { id: 'asahiyama-zoo', name: '旭山動物園', lat: 43.7683, lng: 142.4814, mode: 'japan', img: 'asahiyamaZoo', aliases: ['旭川', 'あさひやま'] },
   { id: 'furano', name: '富良野', lat: 43.3422, lng: 142.3847, mode: 'japan', img: 'furano', aliases: ['富良野ラベンダー', 'ふらの', 'ファーム富田'] },
   { id: 'biei-blue-pond', name: '青い池', lat: 43.4847, lng: 142.6497, mode: 'japan', img: 'bieiBluePond', aliases: ['美瑛', 'びえい', '白金青い池'] },

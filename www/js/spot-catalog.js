@@ -46,7 +46,7 @@ export const MINOR_SPOT_ENTRIES = [
   // ── 日本：自然・景勝 ──
   { id: 'ogasawara', name: '小笠原諸島', lat: 27.0944, lng: 142.1917, mode: 'japan', img: 'ogasawara', aliases: ['父島', '世界自然遺産', 'おがさわら'] },
   { id: 'yakushima', name: '屋久島', lat: 30.3586, lng: 130.5286, mode: 'japan', img: 'yakushima', aliases: ['縄文杉', '白谷雲水峡', 'やくしま', '鹿児島'] },
-  { id: 'shiretoko', name: '知床', lat: 44.1000, lng: 145.1833, mode: 'japan', img: 'shiretoko', aliases: ['知床五湖', '羅臼', 'しれとこ'] },
+  { id: 'shiretoko', name: '知床', lat: 44.1000, lng: 145.1833, mode: 'japan', img: 'shiretoko', aliases: ['知床五湖', '知床国立公園', '羅臼', 'しれとこ', '北海道'] },
   { id: 'akanko', name: '阿寒湖', lat: 43.4561, lng: 144.1006, mode: 'japan', img: 'akanko', aliases: ['阿寒', 'まりも', 'あかんこ'] },
   { id: 'mashuko', name: '摩周湖', lat: 43.5722, lng: 144.5600, mode: 'japan', img: 'mashuko', aliases: ['摩周', 'ましゅうこ'] },
   { id: 'towadako', name: '十和田湖', lat: 40.4711, lng: 140.8856, mode: 'japan', img: 'towadako', aliases: ['とわだこ', '十和田', '青森'] },
