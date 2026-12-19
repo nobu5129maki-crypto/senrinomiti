@@ -97,6 +97,7 @@ const REMOTE = {
   tottoriSakyu: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Tottori_Sand_Dunes.jpg/960px-Tottori_Sand_Dunes.jpg',
   kurobeDam: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Kurobe_dam.jpg/960px-Kurobe_dam.jpg',
   hitachiKaihin: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Miharashino_Oka_%28Hitachi_Seaside_Park%29_01.jpg/960px-Miharashino_Oka_%28Hitachi_Seaside_Park%29_01.jpg',
+  iriomote: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Iriomotejima_ISS039.jpg/960px-Iriomotejima_ISS039.jpg',
   karuizawa: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/220930_St._Paul%27s_Catholic_Church_Karuizawa_Nagano_pref_Japan01s3.jpg/960px-220930_St._Paul%27s_Catholic_Church_Karuizawa_Nagano_pref_Japan01s3.jpg',
   atami: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%E7%86%B1%E6%B5%B7_Atami_Sun_Beach_-_Feb_10%2C_2008.jpg/960px-%E7%86%B1%E6%B5%B7_Atami_Sun_Beach_-_Feb_10%2C_2008.jpg',
   tojinbo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Tojinbo_01.jpg/960px-Tojinbo_01.jpg',
@@ -166,6 +167,7 @@ const REMOTE = {
   chuzenjiko: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_nantai_and_lake_chuzenji.jpg/960px-Mount_nantai_and_lake_chuzenji.jpg',
   daigoji: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Daigoji_Kyoto01s5s4110.jpg/960px-Daigoji_Kyoto01s5s4110.jpg',
   dazaifuTenmangu: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/20100719_Dazaifu_Tenmangu_Shrine_3328.jpg/960px-20100719_Dazaifu_Tenmangu_Shrine_3328.jpg',
+  dejima: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Dejima2018.jpg/960px-Dejima2018.jpg',
   dewaSanzan: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Five_tier_pagoda_at_Mt._Haguro_2006-10-29.jpg/960px-Five_tier_pagoda_at_Mt._Haguro_2006-10-29.jpg',
   disneyWorld: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Cinderella_Castle%2C_Magic_Kingdom_%282026%29.jpg/960px-Cinderella_Castle%2C_Magic_Kingdom_%282026%29.jpg',
   dubrovnik: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg/960px-The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg',
@@ -330,6 +332,7 @@ const REMOTE = {
   yokohamaChinatown: 'https://upload.wikimedia.org/wikipedia/commons/2/20/%E6%A8%AA%E6%B5%9C%E4%B8%AD%E8%8F%AF%E8%A1%97-1.jpg',
   yokohamaLandmark: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Yokohama_Landmark_Tower_201507.JPG/960px-Yokohama_Landmark_Tower_201507.JPG',
   yosemite: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/960px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg',
+  yawataSeitetsu: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Higashida_First_Blast_Furnace.JPG/960px-Higashida_First_Blast_Furnace.JPG',
   yoshinogari: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Yoshinogari_Ancient_Ruins_2008.jpg/960px-Yoshinogari_Ancient_Ruins_2008.jpg',
   zenkoji: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/160501_Zenkoji_Nagano_Japan06s3.jpg/960px-160501_Zenkoji_Nagano_Japan06s3.jpg',
   zuiganji: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/211030_Zuigan-ji_Matsushima_Miyagi_pref_Japan10s3.jpg/960px-211030_Zuigan-ji_Matsushima_Miyagi_pref_Japan10s3.jpg'

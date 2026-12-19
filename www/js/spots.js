@@ -453,7 +453,7 @@ const BASE_SPOTS = [
   {
     id: 'shurijo',
     name: '首里城',
-    aliases: ['那覇', 'しゅりじょう', 'shuri castle', '沖縄'],
+    aliases: ['那覇', 'しゅりじょう', 'shuri castle', '沖縄', '首里城跡'],
     lat: 26.2170,
     lng: 127.7195,
     mode: 'japan',

@@ -54,7 +54,13 @@ export const FAMOUS_SPOT_ENTRIES = [
   { id: 'katsurahama', name: '桂浜', lat: 33.4955, lng: 133.5738, mode: 'japan', img: 'katsurahama', aliases: ['かつらはま', '龍馬像', '高知'], food: 'かつおのたたき', desc: '太平洋を望む桂浜に到着！' },
   { id: 'ashizuri-cape', name: '足摺岬', lat: 32.7238, lng: 133.0203, mode: 'japan', img: 'ashizuri', aliases: ['あしずりみさき', '足摺', '高知'], food: 'かつおのたたき', desc: '四国最南端・足摺岬に到着！' },
 
-  // ── 日本：九州・沖縄 ──
+  // ── 日本：九州・沖縄（地図掲載の名所・新規） ──
+  { id: 'yawata-seitetsu', name: '官営八幡製鐵所', lat: 33.9028, lng: 130.8300, mode: 'japan', img: 'yawataSeitetsu', aliases: ['八幡製鉄所', '北九州', '福岡', 'やはたせいてつしょ'], food: '明太子', desc: '明治日本の産業革命遺産・官営八幡製鐵所に到着！' },
+  { id: 'dejima', name: '出島', lat: 32.7435, lng: 129.8730, mode: 'japan', img: 'dejima', aliases: ['でじま', '長崎'], food: 'ちゃんぽん', desc: '鎖国時代の窓口・出島に到着！' },
+  { id: 'yoshinogari-iseki', name: '吉野ヶ里遺跡', lat: 33.3242, lng: 130.3844, mode: 'japan', img: 'yoshinogari', aliases: ['よしのがり', '佐賀'], food: '佐賀牛', desc: '弥生時代の環濠集落・吉野ヶ里遺跡に到着！' },
+  { id: 'nichinan-kaigan', name: '日南海岸', lat: 31.5790, lng: 131.4300, mode: 'japan', img: 'aoshima', aliases: ['にちなんかいがん', '青島', '宮崎'], food: 'マンゴー', desc: '青島や鬼の洗濯板のある日南海岸に到着！' },
+
+  // ── 日本：九州・沖縄（その他） ──
   { id: 'fukuoka-tower', name: '福岡タワー', lat: 33.5931, lng: 130.3514, mode: 'japan', img: 'fukuokaTower', aliases: ['福岡', 'ふくおかタワー', 'ももち浜'] },
   { id: 'kagoshima-city', name: '鹿児島', lat: 31.5961, lng: 130.5483, mode: 'japan', img: 'sakurajima', aliases: ['かごしま', '仙巌園'] },
   { id: 'naha-kokusai', name: '那覇国際通り', lat: 26.2164, lng: 127.6840, mode: 'japan', img: 'nahaKokusai', aliases: ['国際通り', '那覇', 'なは'] },
