@@ -35,7 +35,7 @@ export const MINOR_SPOT_ENTRIES = [
   { id: 'kumano-nachi', name: '熊野那智大社', lat: 33.6853, lng: 135.8900, mode: 'japan', img: 'kumanoNachi', aliases: ['那智', '那智の滝', '熊野', '和歌山'] },
   { id: 'dewa-sanzan', name: '出羽三山', lat: 38.7008, lng: 140.1017, mode: 'japan', img: 'dewaSanzan', aliases: ['羽黒山', '羽中山', '月山', '出羽'] },
   { id: 'risshakuji', name: '立石寺', lat: 38.3125, lng: 140.4375, mode: 'japan', img: 'risshakuji', aliases: ['山寺', 'りっしゃくじ', '宝珠山'] },
-  { id: 'naritasan', name: '成田山新勝寺', lat: 35.7878, lng: 140.3183, mode: 'japan', img: 'naritasan', aliases: ['成田', '新勝寺', '成田山'] },
+  { id: 'naritasan', name: '成田山新勝寺', lat: 35.7878, lng: 140.3183, mode: 'japan', img: 'naritasan', aliases: ['成田', '新勝寺', '成田山', '千葉'] },
   { id: 'engyoji', name: '書写山圓教寺', lat: 34.8989, lng: 134.9489, mode: 'japan', img: 'engyoji', aliases: ['書写山', '圓教寺', '姫路'] },
   { id: 'yasukuni', name: '靖国神社', lat: 35.6941, lng: 139.7430, mode: 'japan', img: 'yasukuni', aliases: ['千鳥ヶ淵', 'やすくに'] },
   { id: 'heian-jingu', name: '平安神宮', lat: 35.0161, lng: 135.7825, mode: 'japan', img: 'heianJingu', aliases: ['京都', '神苑'] },
@@ -67,7 +67,7 @@ export const MINOR_SPOT_ENTRIES = [
   { id: 'okunikko-kegon', name: '華厳の滝', lat: 36.7378, lng: 139.5031, mode: 'japan', img: 'okunikkoKegon', aliases: ['奥日光', '中禅寺湖', 'けごん'] },
   { id: 'chuzenjiko', name: '中禅寺湖', lat: 36.7228, lng: 139.4847, mode: 'japan', img: 'chuzenjiko', aliases: ['奥日光', 'ちゅうぜんじこ'] },
   { id: 'ashinoko', name: '芦ノ湖', lat: 35.2117, lng: 139.0108, mode: 'japan', img: 'ashinoko', aliases: ['箱根', 'あしのこ'] },
-  { id: 'hakone-shrine', name: '箱根神社', lat: 35.2044, lng: 139.0258, mode: 'japan', img: 'hakoneShrine', aliases: ['箱根', '平和の鳥居'] },
+  { id: 'hakone-shrine', name: '箱根神社', lat: 35.2044, lng: 139.0258, mode: 'japan', img: 'hakoneShrine', aliases: ['箱根', '箱根温泉', '平和の鳥居', '神奈川'] },
   { id: 'shirahama', name: '白良浜', lat: 33.6628, lng: 135.3486, mode: 'japan', img: 'shirahama', aliases: ['南紀白浜', '和歌山', 'しらはま'] },
   { id: 'tojinbo', name: '東尋坊', lat: 36.0772, lng: 136.1228, mode: 'japan', img: 'tojinbo', aliases: ['福井', 'とうじんぼう'] },
   { id: 'geibikei', name: '猊鼻渓', lat: 38.9378, lng: 141.0578, mode: 'japan', img: 'geibikei', aliases: ['一関', 'げいびけい'] },
@@ -81,7 +81,7 @@ export const MINOR_SPOT_ENTRIES = [
   { id: 'ogasawara-minami', name: '南アルプス', lat: 35.4694, lng: 138.2383, mode: 'japan', img: 'ogasawaraMinami', aliases: ['甲斐駒', '北岳', 'みなみあるぷす'] },
 
   // ── 日本：温泉・リゾート ──
-  { id: 'kusatsu-onsen', name: '草津温泉', lat: 36.6208, lng: 138.5961, mode: 'japan', img: 'kusatsuOnsen', aliases: ['草津', '湯畑', 'くさつ'] },
+  { id: 'kusatsu-onsen', name: '草津温泉', lat: 36.6208, lng: 138.5961, mode: 'japan', img: 'kusatsuOnsen', aliases: ['草津', '湯畑', 'くさつ', '群馬'] },
   { id: 'beppu-onsen', name: '別府温泉', lat: 33.2794, lng: 131.4975, mode: 'japan', img: 'beppuOnsen', aliases: ['別府', '地獄めぐり', 'べっぷ', '大分'] },
   { id: 'yufuin', name: '由布院', lat: 33.2653, lng: 131.3839, mode: 'japan', img: 'yufuin', aliases: ['湯布院', 'ゆふいん', '金鱗湖', '大分'] },
   { id: 'dogo-onsen', name: '道後温泉', lat: 33.8517, lng: 132.7861, mode: 'japan', img: 'dogoOnsen', aliases: ['松山', 'どうご'] },

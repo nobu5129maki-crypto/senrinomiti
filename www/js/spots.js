@@ -37,7 +37,7 @@ const BASE_SPOTS = [
   {
     id: 'sensoji',
     name: '浅草寺',
-    aliases: ['浅草', 'せんそうじ', '雷門'],
+    aliases: ['浅草', 'せんそうじ', '雷門', '東京'],
     lat: 35.7147653,
     lng: 139.7966553,
     mode: 'japan',
@@ -219,7 +219,7 @@ const BASE_SPOTS = [
   {
     id: 'nikko-toshogu',
     name: '日光東照宮',
-    aliases: ['東照宮', '日光', 'にっこうとうしょうぐう', 'nikko toshogu', 'toshogu'],
+    aliases: ['東照宮', '日光', 'にっこうとうしょうぐう', 'nikko toshogu', 'toshogu', '栃木'],
     lat: 36.7572,
     lng: 139.5988,
     mode: 'japan',
@@ -505,7 +505,7 @@ const BASE_SPOTS = [
   {
     id: 'enoshima',
     name: '江の島',
-    aliases: ['えのしま', 'enoshima'],
+    aliases: ['えのしま', 'enoshima', '神奈川', '湘南'],
     lat: 35.2998,
     lng: 139.4803,
     mode: 'japan',

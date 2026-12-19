@@ -37,6 +37,17 @@ export const FAMOUS_SPOT_ENTRIES = [
   { id: 'hamana-ko', name: '浜名湖', lat: 34.7411, lng: 137.5697, mode: 'japan', img: 'hamanaKo', aliases: ['はまなこ', '静岡'], food: 'お茶', desc: 'うなぎの浜名湖に到着！' },
   { id: 'atsuta-jingu', name: '熱田神宮', lat: 35.1274, lng: 136.9087, mode: 'japan', img: 'atsutaJingu', aliases: ['あつたじんぐう', '名古屋', '愛知'], food: 'ういろう', desc: '草薙剣の社・熱田神宮に到着！' },
 
+  // ── 日本：関東（地図掲載の名所・新規） ──
+  { id: 'tomioka-silk-mill', name: '富岡製糸場', lat: 36.2553, lng: 138.8878, mode: 'japan', img: 'tomiokaSilkMill', aliases: ['とみおかせいしじょう', '富岡', '群馬'], food: 'こんにゃく', desc: '世界遺産・日本初の近代製糸工場・富岡製糸場に到着！' },
+  { id: 'nasu-kogen', name: '那須高原', lat: 37.1097, lng: 140.0012, mode: 'japan', img: 'nasuKogen', aliases: ['なすこうげん', '那須', '栃木'], food: '餃子', desc: '那須岳のふもと・那須高原に到着！' },
+  { id: 'kairakuen-garden', name: '偕楽園', lat: 36.3731, lng: 140.4561, mode: 'japan', img: 'kairakuen', aliases: ['かいらくえん', '水戸', '茨城'], food: '納豆', desc: '日本三名園・偕楽園に到着！' },
+  { id: 'kasumigaura', name: '霞ヶ浦', lat: 36.0500, lng: 140.3833, mode: 'japan', img: 'kasumigaura', aliases: ['かすみがうら', '霞ケ浦', '茨城'], food: '納豆', desc: '日本第二の湖・霞ヶ浦に到着！' },
+  { id: 'nagatoro-keikoku', name: '長瀞渓谷', lat: 36.0918, lng: 139.1170, mode: 'japan', img: 'nagatoroKeikoku', aliases: ['ながとろ', '岩畳', '秩父', '埼玉'], food: '草加せんべい', desc: '岩畳と荒川の名勝・長瀞渓谷に到着！' },
+  { id: 'mitsumine-jinja', name: '三峯神社', lat: 35.9254, lng: 138.9304, mode: 'japan', img: 'mitsumineJinja', aliases: ['みつみねじんじゃ', '秩父', '埼玉'], food: '草加せんべい', desc: '三峰山の奥宮・三峯神社に到着！' },
+  { id: 'kujukuri-hama', name: '九十九里浜', lat: 35.5000, lng: 140.4333, mode: 'japan', img: 'kujukuriHama', aliases: ['くじゅうくりはま', '千葉'], food: '落花生', desc: '日本最大級の砂浜・九十九里浜に到着！' },
+  { id: 'mount-takao', name: '高尾山', lat: 35.6253, lng: 139.2436, mode: 'japan', img: 'mountTakao', aliases: ['たかおさん', '八王子', '東京'], food: 'もんじゃ焼き', desc: '都心から近い霊峰・高尾山に到着！' },
+  { id: 'hakone-onsen', name: '箱根温泉', lat: 35.2323, lng: 139.1067, mode: 'japan', img: 'hakoneShrine', aliases: ['はこねおんせん', '箱根', '神奈川'], food: 'シラス', desc: '富士を望む名湯・箱根温泉に到着！' },
+
   // ── 日本：関西・中部 ──
   { id: 'nijo-castle', name: '二条城', lat: 35.0142, lng: 135.7485, mode: 'japan', img: 'nijoCastle', aliases: ['二条', 'にじょうじょう', '京都二条城'] },
   { id: 'gion', name: '祇園', lat: 35.0037, lng: 135.7788, mode: 'japan', img: 'gion', aliases: ['花見小路', 'ぎおん', '京都祇園'] },
