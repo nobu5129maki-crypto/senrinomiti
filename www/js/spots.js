@@ -167,7 +167,7 @@ const BASE_SPOTS = [
   {
     id: 'sendai-castle',
     name: '仙台城',
-    aliases: ['仙台', '青葉城', 'せんだい', '仙台市', 'sendai'],
+    aliases: ['仙台', '青葉城', 'せんだい', '仙台市', 'sendai', '宮城', '仙台城跡'],
     lat: 38.2656,
     lng: 140.8556,
     mode: 'japan',
@@ -206,7 +206,7 @@ const BASE_SPOTS = [
   {
     id: 'matsushima',
     name: '松島',
-    aliases: ['松島湾', 'まつしま', '日本三景松島'],
+    aliases: ['松島湾', 'まつしま', '日本三景松島', '宮城'],
     lat: 38.3700,
     lng: 141.0600,
     mode: 'japan',
@@ -362,7 +362,7 @@ const BASE_SPOTS = [
   {
     id: 'matsushima',
     name: '松島',
-    aliases: ['松島湾', 'まつしま', 'matsushima'],
+    aliases: ['松島湾', 'まつしま', 'matsushima', '宮城'],
     lat: 38.3700,
     lng: 141.0600,
     mode: 'japan',

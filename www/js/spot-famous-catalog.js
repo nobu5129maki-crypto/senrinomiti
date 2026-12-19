@@ -71,6 +71,15 @@ export const FAMOUS_SPOT_ENTRIES = [
   { id: 'biei-blue-pond', name: '青い池', lat: 43.4847, lng: 142.6497, mode: 'japan', img: 'bieiBluePond', aliases: ['美瑛', 'びえい', '白金青い池'] },
   { id: 'niseko', name: 'ニセコ', lat: 42.8047, lng: 140.6874, mode: 'japan', img: 'niseko', aliases: ['ニセコスキー', 'にせこ', '二世古'] },
 
+  // ── 日本：東北（地図掲載の名所・新規） ──
+  { id: 'sannai-maruyama', name: '三内丸山遺跡', lat: 40.8114, lng: 140.6967, mode: 'japan', img: 'sannaiMaruyama', aliases: ['さんないまるやま', '縄文遺跡', '青森'], food: 'りんご', desc: '縄文の大集落跡・三内丸山遺跡に到着！' },
+  { id: 'tazawa-ko', name: '田沢湖', lat: 39.7250, lng: 140.6614, mode: 'japan', img: 'tazawaKo', aliases: ['たざわこ', '秋田'], food: 'きりたんぽ', desc: '日本最深の湖・田沢湖に到着！' },
+  { id: 'kakunodate', name: '角館', lat: 39.6005, lng: 140.5614, mode: 'japan', img: 'kakunodate', aliases: ['角館武家屋敷通り', '武家屋敷通り', 'みちのくの小京都', '秋田'], food: 'きりたんぽ', desc: '武家屋敷が並ぶ角館に到着！' },
+  { id: 'oga-hanto', name: '男鹿半島', lat: 40.0067, lng: 139.7008, mode: 'japan', img: 'ogaHanto', aliases: ['おがはんとう', '男鹿', 'ナマハゲ', '秋田'], food: 'きりたんぽ', desc: 'ナマハゲの里・男鹿半島に到着！' },
+  { id: 'jodogahama', name: '浄土ヶ浜', lat: 39.9297, lng: 141.9210, mode: 'japan', img: 'jodogahama', aliases: ['じょうどがはま', '宮古', '岩手'], food: 'わんこそば', desc: '白い岩石の海岸・浄土ヶ浜に到着！' },
+  { id: 'ginzan-onsen', name: '銀山温泉', lat: 38.5697, lng: 140.5311, mode: 'japan', img: 'ginzanOnsen', aliases: ['ぎんざんおんせん', '尾花沢', '山形'], food: 'さくらんぼ', desc: '雪景色の温泉街・銀山温泉に到着！' },
+  { id: 'zao-onsen', name: '蔵王温泉', lat: 38.1687, lng: 140.3974, mode: 'japan', img: 'zaoOnsen', aliases: ['ざおうおんせん', '山形'], food: 'さくらんぼ', desc: 'スキーと温泉の蔵王温泉に到着！' },
+
   // ── 日本：中国・四国（地図掲載の名所・新規） ──
   { id: 'iwami-ginzan', name: '石見銀山', lat: 35.1128, lng: 132.4350, mode: 'japan', img: 'iwamiGinzan', aliases: ['いわみぎんざん', '大森', '島根'], food: '出雲そば', desc: '世界遺産・石見銀山に到着！' },
   { id: 'shinji-lake', name: '宍道湖', lat: 35.4500, lng: 132.9667, mode: 'japan', img: 'shinjiLake', aliases: ['しんじこ', '松江', '島根'], food: '七味アユ', desc: '日没の宍道湖・夕日スポットに到着！' },
