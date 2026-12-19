@@ -43,8 +43,18 @@ export const FAMOUS_SPOT_ENTRIES = [
   { id: 'biei-blue-pond', name: '青い池', lat: 43.4847, lng: 142.6497, mode: 'japan', img: 'bieiBluePond', aliases: ['美瑛', 'びえい', '白金青い池'] },
   { id: 'niseko', name: 'ニセコ', lat: 42.8047, lng: 140.6874, mode: 'japan', img: 'niseko', aliases: ['ニセコスキー', 'にせこ', '二世古'] },
 
-  // ── 日本：中国・四国・九州・沖縄 ──
-  { id: 'miyajima', name: '宮島', lat: 34.2959, lng: 132.3198, mode: 'japan', img: 'itsukushima', aliases: ['厳島', 'みやじま'] },
+  // ── 日本：中国・四国（地図掲載の名所・新規） ──
+  { id: 'iwami-ginzan', name: '石見銀山', lat: 35.1128, lng: 132.4350, mode: 'japan', img: 'iwamiGinzan', aliases: ['いわみぎんざん', '大森', '島根'], food: '出雲そば', desc: '世界遺産・石見銀山に到着！' },
+  { id: 'shinji-lake', name: '宍道湖', lat: 35.4500, lng: 132.9667, mode: 'japan', img: 'shinjiLake', aliases: ['しんじこ', '松江', '島根'], food: '七味アユ', desc: '日没の宍道湖・夕日スポットに到着！' },
+  { id: 'korakuen', name: '後楽園', lat: 34.6681, lng: 133.9351, mode: 'japan', img: 'korakuen', aliases: ['岡山後楽園', 'こうらくえん', '岡山'], food: 'きびだんご', desc: '日本三名園・後楽園に到着！' },
+  { id: 'kibitsu-jinja', name: '吉備津神社', lat: 34.6707, lng: 133.8506, mode: 'japan', img: 'kibitsuShrine', aliases: ['きびつじんじゃ', '岡山'], food: 'きびだんご', desc: '桃太郎伝説の社・吉備津神社に到着！' },
+  { id: 'miyajima', name: '宮島', lat: 34.2959, lng: 132.3198, mode: 'japan', img: 'itsukushima', aliases: ['厳島神社', '厳島', 'みやじま', '広島'], food: 'もみじ饅頭', desc: '海上の大鳥居・宮島に到着！' },
+  { id: 'kintai-bridge', name: '錦帯橋', lat: 34.1672, lng: 132.1786, mode: 'japan', img: 'kintaiBridge', aliases: ['きんたいきょう', '岩国', '山口'], food: 'ふぐ', desc: '日本三名橋・錦帯橋に到着！' },
+  { id: 'kotohira-gu', name: '金刀比羅宮', lat: 34.1840, lng: 133.8095, mode: 'japan', img: 'kotohira', aliases: ['こんぴらさん', '琴平', '香川'], food: '讃岐うどん', desc: '「こんぴらさん」・金刀比羅宮に到着！' },
+  { id: 'katsurahama', name: '桂浜', lat: 33.4955, lng: 133.5738, mode: 'japan', img: 'katsurahama', aliases: ['かつらはま', '龍馬像', '高知'], food: 'かつおのたたき', desc: '太平洋を望む桂浜に到着！' },
+  { id: 'ashizuri-cape', name: '足摺岬', lat: 32.7238, lng: 133.0203, mode: 'japan', img: 'ashizuri', aliases: ['あしずりみさき', '足摺', '高知'], food: 'かつおのたたき', desc: '四国最南端・足摺岬に到着！' },
+
+  // ── 日本：九州・沖縄 ──
   { id: 'fukuoka-tower', name: '福岡タワー', lat: 33.5931, lng: 130.3514, mode: 'japan', img: 'fukuokaTower', aliases: ['福岡', 'ふくおかタワー', 'ももち浜'] },
   { id: 'kagoshima-city', name: '鹿児島', lat: 31.5961, lng: 130.5483, mode: 'japan', img: 'sakurajima', aliases: ['かごしま', '仙巌園'] },
   { id: 'naha-kokusai', name: '那覇国際通り', lat: 26.2164, lng: 127.6840, mode: 'japan', img: 'nahaKokusai', aliases: ['国際通り', '那覇', 'なは'] },

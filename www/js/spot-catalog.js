@@ -94,7 +94,7 @@ export const MINOR_SPOT_ENTRIES = [
 
   // ── 日本：町並み・文化 ──
   { id: 'kurashiki', name: '倉敷美観地区', lat: 34.5950, lng: 133.7725, mode: 'japan', img: 'kurashiki', aliases: ['倉敷', 'くらしき'] },
-  { id: 'tomonoura', name: '鞆の浦', lat: 34.3833, lng: 133.3833, mode: 'japan', img: 'tomonoura', aliases: ['福山', 'とものうら'] },
+  { id: 'tomonoura', name: '鞆の浦', lat: 34.3833, lng: 133.3833, mode: 'japan', img: 'tomonoura', aliases: ['福山', 'とものうら', '広島'] },
   { id: 'magome', name: '馬籠宿', lat: 35.5217, lng: 137.5628, mode: 'japan', img: 'magome', aliases: ['中山道', 'まごめ'] },
   { id: 'tsumago', name: '妻籠宿', lat: 35.5783, lng: 137.5939, mode: 'japan', img: 'tsumago', aliases: ['中山道', 'つまご'] },
   { id: 'kawagoe', name: '川越', lat: 35.9250, lng: 139.4858, mode: 'japan', img: 'kawagoe', aliases: ['小江戸', '時の鐘', 'かわごえ'] },
