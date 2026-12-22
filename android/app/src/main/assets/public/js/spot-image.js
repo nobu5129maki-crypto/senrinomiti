@@ -13,7 +13,26 @@ const GENERIC_IMAGE_SPOT_IDS = {
 /** 削除済み・404 が確認された古い Wikimedia パス */
 const KNOWN_BROKEN_IMAGE_RE = [
   /\/Matsushima_miyagi\.jpg/i, // 旧URL（_z 無し）は削除済み
+  /\/thumb\/8\/8e\/Himeji_castle_in_may_2015\.jpg/i,
+  /\/thumb\/4\/4c\/Nagoya_Castle/i,
+  /\/thumb\/5\/5a\/Osaka_Castle_02bs3200\.jpg/i,
+  /\/thumb\/9\/93\/Burj_Khalifa\.jpg/i,
 ];
+
+/** 同じ img の古い補完が、あとから選んだ目的地を上書きしないための世代番号 */
+function nextSpotImageToken(imgEl) {
+  const next = String((Number(imgEl.dataset.spotImageToken) || 0) + 1);
+  imgEl.dataset.spotImageToken = next;
+  return next;
+}
+
+/** 目的地を消したときなど、進行中の画像補完を無効化する */
+export function bumpSpotImageToken(imgEl) {
+  if (!imgEl) return;
+  nextSpotImageToken(imgEl);
+  imgEl.onload = null;
+  imgEl.onerror = null;
+}
 
 /** このセッション中に読み込み失敗した URL（毎回 404 を叩き直さない） */
 const deadUrls = new Set();
@@ -124,7 +143,16 @@ export function isCatalogSpot(spotId, name) {
 export function applySpotImage(imgEl, spotId, name, storedUrl = null) {
   if (!imgEl) return lockSpotImage(spotId, name);
 
+  nextSpotImageToken(imgEl);
+  imgEl.onload = null;
+  imgEl.dataset.spotName = name || '';
+  imgEl.dataset.spotId = spotId || '';
+
   const locked = lockSpotImage(spotId, name);
+  if (locked?.spotLabel && !imgEl.dataset.spotName) {
+    imgEl.dataset.spotName = locked.spotLabel;
+  }
+  if (locked?.spotId) imgEl.dataset.spotId = locked.spotId;
   const url = resolveSpotImageUrl(spotId, name, storedUrl);
   const fallback = (locked?.spotImage && !isBlockedGenericUrl(locked.spotImage, locked.spotId || spotId))
     ? locked.spotImage

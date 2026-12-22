@@ -6,6 +6,7 @@ import { SPOT_IMAGES } from './image-urls.js';
 import { expandSpotEntries, MINOR_SPOT_ENTRIES } from './spot-catalog.js';
 import { FAMOUS_SPOT_ENTRIES } from './spot-famous-catalog.js';
 import { haversineDistance } from './geo.js';
+import { stripPrefecturePrefix } from './ja-areas.js';
 
 const BASE_SPOTS = [
   {
@@ -37,7 +38,7 @@ const BASE_SPOTS = [
   {
     id: 'sensoji',
     name: '浅草寺',
-    aliases: ['浅草', 'せんそうじ', '雷門'],
+    aliases: ['浅草', 'せんそうじ', '雷門', '東京'],
     lat: 35.7147653,
     lng: 139.7966553,
     mode: 'japan',
@@ -63,7 +64,7 @@ const BASE_SPOTS = [
   {
     id: 'fuji',
     name: '富士山',
-    aliases: ['富士', 'mt fuji', 'mount fuji', '富士五湖', '五合目'],
+    aliases: ['富士', 'mt fuji', 'mount fuji', '富士五湖', '五合目', '山梨', '静岡'],
     lat: 35.3606255,
     lng: 138.7274404,
     mode: 'japan',
@@ -154,7 +155,7 @@ const BASE_SPOTS = [
   {
     id: 'kenrokuen',
     name: '兼六園',
-    aliases: ['金沢兼六園', 'けんろくえん'],
+    aliases: ['金沢兼六園', 'けんろくえん', '石川'],
     lat: 36.5620127,
     lng: 136.6626855,
     mode: 'japan',
@@ -167,7 +168,7 @@ const BASE_SPOTS = [
   {
     id: 'sendai-castle',
     name: '仙台城',
-    aliases: ['仙台', '青葉城', 'せんだい', '仙台市', 'sendai'],
+    aliases: ['仙台', '青葉城', 'せんだい', '仙台市', 'sendai', '宮城', '仙台城跡'],
     lat: 38.2656,
     lng: 140.8556,
     mode: 'japan',
@@ -206,7 +207,7 @@ const BASE_SPOTS = [
   {
     id: 'matsushima',
     name: '松島',
-    aliases: ['松島湾', 'まつしま', '日本三景松島'],
+    aliases: ['松島湾', 'まつしま', '日本三景松島', '宮城'],
     lat: 38.3700,
     lng: 141.0600,
     mode: 'japan',
@@ -219,7 +220,7 @@ const BASE_SPOTS = [
   {
     id: 'nikko-toshogu',
     name: '日光東照宮',
-    aliases: ['東照宮', '日光', 'にっこうとうしょうぐう', 'nikko toshogu', 'toshogu'],
+    aliases: ['東照宮', '日光', 'にっこうとうしょうぐう', 'nikko toshogu', 'toshogu', '栃木'],
     lat: 36.7572,
     lng: 139.5988,
     mode: 'japan',
@@ -232,7 +233,7 @@ const BASE_SPOTS = [
   {
     id: 'himeji-castle',
     name: '姫路城',
-    aliases: ['姫路', '白鷺城', 'ひめじじょう', 'himeji castle'],
+    aliases: ['姫路', '白鷺城', 'ひめじじょう', 'himeji castle', '兵庫'],
     lat: 34.8394,
     lng: 134.6939,
     mode: 'japan',
@@ -245,7 +246,7 @@ const BASE_SPOTS = [
   {
     id: 'todaiji',
     name: '東大寺',
-    aliases: ['奈良大仏', '大仏殿', 'とうだいじ'],
+    aliases: ['奈良大仏', '大仏殿', 'とうだいじ', '奈良'],
     lat: 34.6889,
     lng: 135.8399,
     mode: 'japan',
@@ -271,7 +272,7 @@ const BASE_SPOTS = [
   {
     id: 'arashiyama',
     name: '嵐山',
-    aliases: ['渡月橋', 'あらしやま', '竹林の道'],
+    aliases: ['渡月橋', 'あらしやま', '竹林の道', '京都'],
     lat: 35.0094,
     lng: 135.6772,
     mode: 'japan',
@@ -284,7 +285,7 @@ const BASE_SPOTS = [
   {
     id: 'shirakawago',
     name: '白川郷',
-    aliases: ['白川郷合掌造り', 'しらかわごう', 'shirakawa-go'],
+    aliases: ['白川郷合掌造り', 'しらかわごう', 'shirakawa-go', '岐阜'],
     lat: 36.2578,
     lng: 136.9060,
     mode: 'japan',
@@ -362,7 +363,7 @@ const BASE_SPOTS = [
   {
     id: 'matsushima',
     name: '松島',
-    aliases: ['松島湾', 'まつしま', 'matsushima'],
+    aliases: ['松島湾', 'まつしま', 'matsushima', '宮城'],
     lat: 38.3700,
     lng: 141.0600,
     mode: 'japan',
@@ -453,7 +454,7 @@ const BASE_SPOTS = [
   {
     id: 'shurijo',
     name: '首里城',
-    aliases: ['那覇', 'しゅりじょう', 'shuri castle', '沖縄'],
+    aliases: ['那覇', 'しゅりじょう', 'shuri castle', '沖縄', '首里城跡'],
     lat: 26.2170,
     lng: 127.7195,
     mode: 'japan',
@@ -479,7 +480,7 @@ const BASE_SPOTS = [
   {
     id: 'amanohashidate',
     name: '天橋立',
-    aliases: ['あまのはしだて', 'amanohashidate', '日本三景'],
+    aliases: ['あまのはしだて', 'amanohashidate', '日本三景', '京都'],
     lat: 35.5647,
     lng: 135.1878,
     mode: 'japan',
@@ -505,7 +506,7 @@ const BASE_SPOTS = [
   {
     id: 'enoshima',
     name: '江の島',
-    aliases: ['えのしま', 'enoshima'],
+    aliases: ['えのしま', 'enoshima', '神奈川', '湘南'],
     lat: 35.2998,
     lng: 139.4803,
     mode: 'japan',
@@ -998,15 +999,22 @@ function isDisallowedExactAlias(alias, spot) {
   return name !== na && !name.includes(na) && !na.includes(name);
 }
 
-/** 名称・別名の完全一致で名所を解決 */
-export function findExactSpotByName(name) {
-  const q = cleanSpotName(name);
-  if (!q) return null;
-  const nq = normalize(q);
+function findExactSpotByNormalizedName(nq) {
+  if (!nq) return null;
   return SPOTS.find((s) => {
     if (normalize(s.name) === nq) return true;
     return s.aliases.some((a) => normalize(a) === nq && !isDisallowedExactAlias(a, s));
   }) || null;
+}
+
+/** 名称・別名の完全一致で名所を解決 */
+export function findExactSpotByName(name) {
+  const q = cleanSpotName(name);
+  if (!q) return null;
+  const exact = findExactSpotByNormalizedName(normalize(q));
+  if (exact) return exact;
+  const rest = stripPrefecturePrefix(q);
+  return rest ? findExactSpotByNormalizedName(normalize(rest)) : null;
 }
 
 /** ルート設定時に名所マスタへ自動解決（曖昧な別名・部分一致は使わない） */
@@ -1095,15 +1103,21 @@ function matchesSpot(spot, query, minScore = 0) {
   return scoreSpotForSuggest(spot, query) >= Math.max(minScore, 1);
 }
 
+function scoreSpotQueries(spot, queries) {
+  return Math.max(...queries.map((q) => scoreSpotForSuggest(spot, q)));
+}
+
 export function searchSpots(query, mode = 'japan', minScore = 0) {
   const q = query.trim();
   if (q.length < 2) return [];
+  const rest = stripPrefecturePrefix(q);
+  const queries = rest ? [q, rest] : [q];
 
   return SPOTS.filter((spot) => {
     if (mode === 'japan' && spot.mode === 'world') return false;
-    return matchesSpot(spot, q, minScore);
+    return scoreSpotQueries(spot, queries) >= Math.max(minScore, 1);
   })
-    .map((spot) => ({ spot, score: scoreSpotForSuggest(spot, q) }))
+    .map((spot) => ({ spot, score: scoreSpotQueries(spot, queries) }))
     .sort((a, b) => b.score - a.score)
     .map(({ spot }) => spot);
 }
