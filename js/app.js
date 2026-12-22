@@ -119,7 +119,7 @@ import {
 import * as userMsg from './user-messages.js';
 import { enrichCheckpoint, getDestinationLandmark, DEFAULT_SPOT, DEFAULT_FOOD, FALLBACK_SPOT, needsRemoteImage, findLandmarkKey } from './landmarks.js';
 import { fetchPlaceImage, fetchRegisteredSpotRepairImage } from './wiki-images.js';
-import { applySpotImage, isCatalogSpot, resolveSpotImageUrl } from './spot-image.js';
+import { applySpotImage, bumpSpotImageToken, isCatalogSpot, resolveSpotImageUrl } from './spot-image.js';
 
 
 
@@ -194,12 +194,15 @@ function hideMissingImageFrame(imgEl) {
  * applySpotImage が諦めたら Wikipedia のページ画像で補完し、無ければ枠を隠す。
  */
 function bindMissingSpotImageRepair() {
-  const inflight = new WeakSet();
+  const inflight = new Map();
   document.addEventListener('spot-image-missing', async (event) => {
     const img = event.target;
-    if (!(img instanceof HTMLImageElement) || inflight.has(img)) return;
-    inflight.add(img);
-    const name = event.detail?.name || '';
+    if (!(img instanceof HTMLImageElement)) return;
+
+    const token = img.dataset.spotImageToken || '';
+    const name = event.detail?.name || img.dataset.spotName || '';
+    if (inflight.get(img) === token) return;
+    inflight.set(img, token);
 
     let url = null;
     try {
@@ -208,19 +211,38 @@ function bindMissingSpotImageRepair() {
       url = null;
     }
 
-    if (!img.isConnected) return;
+    if (inflight.get(img) === token) inflight.delete(img);
+
+    const stale = !img.isConnected || (img.dataset.spotImageToken || '') !== token;
+    if (stale) {
+      // 取得中に目的地が変わった場合、新しい目的地の補完をやり直す
+      if (
+        img.isConnected
+        && img.classList.contains('spot-image-missing')
+        && !img.getAttribute('src')
+      ) {
+        img.dispatchEvent(new CustomEvent('spot-image-missing', {
+          bubbles: true,
+          detail: { spotId: img.dataset.spotId || '', name: img.dataset.spotName || '' }
+        }));
+      }
+      return;
+    }
+
     if (!url) {
       hideMissingImageFrame(img);
       return;
     }
 
     img.onerror = () => {
+      if ((img.dataset.spotImageToken || '') !== token) return;
       img.onerror = null;
       img.removeAttribute('src');
       img.classList.add('spot-image-missing');
       hideMissingImageFrame(img);
     };
     img.onload = () => {
+      if ((img.dataset.spotImageToken || '') !== token) return;
       img.onload = null;
       img.classList.remove('spot-image-missing');
       const wrap = img.closest('#destination-hero, #end-preview');
@@ -243,6 +265,7 @@ function showDestinationPreview(place) {
 
   if (!place) {
     wrap.hidden = true;
+    bumpSpotImageToken(img);
     img.removeAttribute('src');
     img.alt = '';
     img.classList.add('spot-image-missing');
@@ -271,6 +294,7 @@ function showDashboardDestinationImage(route) {
 
   if (!route) {
     wrap.hidden = true;
+    bumpSpotImageToken(img);
     img.removeAttribute('src');
     img.alt = '';
     img.classList.add('spot-image-missing');

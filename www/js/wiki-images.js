@@ -53,7 +53,7 @@ async function searchWikiTitle(query, lang) {
   return data.query?.search?.[0]?.title || null;
 }
 
-async function fetchWikiSummaryImage(title, lang) {
+async function fetchWikiSummaryImage(title, lang, expectedName = title) {
   const encoded = encodeURIComponent(title.replace(/ /g, '_'));
   const res = await fetch(
     `https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encoded}`,
@@ -61,6 +61,10 @@ async function fetchWikiSummaryImage(title, lang) {
   );
   if (!res.ok) return null;
   const data = await res.json();
+  if (data.type === 'disambiguation') return null;
+  if (expectedName && !wikiTitleMatchesSpot(data.title || title, expectedName) && !wikiTitleMatchesSpot(title, expectedName)) {
+    return null;
+  }
   const thumb = data.thumbnail?.source;
   if (thumb && isSceneryImage(thumb)) return thumb.replace(/\/(\d+)px-/, '/960px-');
   const original = data.originalimage?.source;
@@ -70,10 +74,24 @@ async function fetchWikiSummaryImage(title, lang) {
 
 function isSceneryImage(url) {
   if (!url) return false;
-  if (/\.svg|Flag_of|flag_of|Coat_of_arms|Emblem_of|Map_of|Locator_map|logo|Logo|icon|Icon|signage|School|school/i.test(url)) {
+  if (/\.svg|Flag_of|flag_of|Coat_of_arms|Emblem_of|Map_of|Locator_map|location_map|Location_map|logo|Logo|icon|Icon|signage|School|school/i.test(url)) {
     return false;
   }
   return true;
+}
+
+function normalizeWikiTitle(value) {
+  return String(value || '')
+    .toLowerCase()
+    .replace(/[\s_\-・･]/g, '');
+}
+
+/** 補完画像のページ名が、今表示している目的地名と対応しているか */
+export function wikiTitleMatchesSpot(title, name) {
+  const page = normalizeWikiTitle(title);
+  const spot = normalizeWikiTitle(name);
+  if (!page || !spot) return false;
+  return page === spot || page.includes(spot) || spot.includes(page);
 }
 
 /** Commons 検索用の英語クエリ（日本語地名 → 風景写真） */
@@ -228,9 +246,16 @@ export async function fetchRegisteredSpotRepairImage(spotName) {
 
   for (const lang of ['ja', 'en']) {
     try {
+      // 名称そのもののページを先に見る。検索1件目は別ページになり得る
+      const exact = await fetchWikiSummaryImage(name, lang, name);
+      if (exact && !isBlockedImageUrl(exact)) {
+        saveCacheEntry(cacheKey, exact);
+        return exact;
+      }
+
       const title = await searchWikiTitle(name, lang);
-      if (!title) continue;
-      const url = await fetchWikiSummaryImage(title, lang);
+      if (!title || !wikiTitleMatchesSpot(title, name)) continue;
+      const url = await fetchWikiSummaryImage(title, lang, name);
       if (url && !isBlockedImageUrl(url)) {
         saveCacheEntry(cacheKey, url);
         return url;
