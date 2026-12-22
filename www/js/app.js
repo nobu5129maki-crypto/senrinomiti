@@ -2020,6 +2020,11 @@ async function resolvePlace(key, inputValue) {
   }
 
   if (!looksLikeAddress(q)) {
+    const resolvedSpot = findResolvableSpot(q, state.mode);
+    if (resolvedSpot) {
+      return attachSpotMetadata(spotToPlace(resolvedSpot));
+    }
+
     if (state.mode === 'japan') {
       const localArea = resolveJapaneseArea(q, state.mode);
       if (localArea) return localArea;
@@ -2027,11 +2032,6 @@ async function resolvePlace(key, inputValue) {
 
     const localCity = resolveLocalPlace(q, state.mode);
     if (localCity) return localCity;
-
-    const resolvedSpot = findResolvableSpot(q, state.mode);
-    if (resolvedSpot) {
-      return attachSpotMetadata(spotToPlace(resolvedSpot));
-    }
   }
 
   const results = await searchPlaces(q, state.mode);

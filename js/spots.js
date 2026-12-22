@@ -6,6 +6,7 @@ import { SPOT_IMAGES } from './image-urls.js';
 import { expandSpotEntries, MINOR_SPOT_ENTRIES } from './spot-catalog.js';
 import { FAMOUS_SPOT_ENTRIES } from './spot-famous-catalog.js';
 import { haversineDistance } from './geo.js';
+import { stripPrefecturePrefix } from './ja-areas.js';
 
 const BASE_SPOTS = [
   {
@@ -998,15 +999,22 @@ function isDisallowedExactAlias(alias, spot) {
   return name !== na && !name.includes(na) && !na.includes(name);
 }
 
-/** 名称・別名の完全一致で名所を解決 */
-export function findExactSpotByName(name) {
-  const q = cleanSpotName(name);
-  if (!q) return null;
-  const nq = normalize(q);
+function findExactSpotByNormalizedName(nq) {
+  if (!nq) return null;
   return SPOTS.find((s) => {
     if (normalize(s.name) === nq) return true;
     return s.aliases.some((a) => normalize(a) === nq && !isDisallowedExactAlias(a, s));
   }) || null;
+}
+
+/** 名称・別名の完全一致で名所を解決 */
+export function findExactSpotByName(name) {
+  const q = cleanSpotName(name);
+  if (!q) return null;
+  const exact = findExactSpotByNormalizedName(normalize(q));
+  if (exact) return exact;
+  const rest = stripPrefecturePrefix(q);
+  return rest ? findExactSpotByNormalizedName(normalize(rest)) : null;
 }
 
 /** ルート設定時に名所マスタへ自動解決（曖昧な別名・部分一致は使わない） */
@@ -1095,15 +1103,21 @@ function matchesSpot(spot, query, minScore = 0) {
   return scoreSpotForSuggest(spot, query) >= Math.max(minScore, 1);
 }
 
+function scoreSpotQueries(spot, queries) {
+  return Math.max(...queries.map((q) => scoreSpotForSuggest(spot, q)));
+}
+
 export function searchSpots(query, mode = 'japan', minScore = 0) {
   const q = query.trim();
   if (q.length < 2) return [];
+  const rest = stripPrefecturePrefix(q);
+  const queries = rest ? [q, rest] : [q];
 
   return SPOTS.filter((spot) => {
     if (mode === 'japan' && spot.mode === 'world') return false;
-    return matchesSpot(spot, q, minScore);
+    return scoreSpotQueries(spot, queries) >= Math.max(minScore, 1);
   })
-    .map((spot) => ({ spot, score: scoreSpotForSuggest(spot, q) }))
+    .map((spot) => ({ spot, score: scoreSpotQueries(spot, queries) }))
     .sort((a, b) => b.score - a.score)
     .map(({ spot }) => spot);
 }

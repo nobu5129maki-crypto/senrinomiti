@@ -1,4 +1,4 @@
 /** 自動生成 — scripts/build-web.js */
-export const APP_VERSION = '1.0.35';
-export const APP_BUILT_AT = '2026-12-22T12:04:30.916Z';
+export const APP_VERSION = '1.0.36';
+export const APP_BUILT_AT = '2026-12-22T12:38:08.563Z';
 export const APP_PRODUCTION_URL = 'https://senrinomiti.vercel.app';

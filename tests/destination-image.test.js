@@ -4,6 +4,8 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import { resolveSpotImageUrl } from '../js/spot-image.js';
 import { wikiTitleMatchesSpot } from '../js/wiki-images.js';
+import { findExactSpotByName } from '../js/spots.js';
+import { searchLocalPlaces } from '../js/geocode.js';
 
 describe('destination images', () => {
   it('resolves 金閣寺 to its own photo', () => {
@@ -24,6 +26,17 @@ describe('destination images', () => {
     assert.match(himeji, /\/c\/c1\//);
     assert.match(kibitsu, /Kibitsu_Jinja/);
     assert.notEqual(himeji, kibitsu);
+  });
+
+  it('resolves 岡山県の後楽園 to the garden photo, not Tokyo Dome', () => {
+    const spot = findExactSpotByName('岡山県　後楽園');
+    assert.equal(spot?.id, 'korakuen');
+    const url = resolveSpotImageUrl(spot.id, '後楽園');
+    assert.match(url, /Okayama_Korakuen_Garden01/);
+    assert.equal(/Tokyo_Dome/i.test(url), false);
+
+    const hits = searchLocalPlaces('岡山県　後楽園', 'japan');
+    assert.equal(hits[0]?.spotId, 'korakuen');
   });
 
   it('does not treat a mismatched Wikipedia title as the same spot', () => {

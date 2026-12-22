@@ -88,7 +88,7 @@ export const FAMOUS_SPOT_ENTRIES = [
   // ── 日本：中国・四国（地図掲載の名所・新規） ──
   { id: 'iwami-ginzan', name: '石見銀山', lat: 35.1128, lng: 132.4350, mode: 'japan', img: 'iwamiGinzan', aliases: ['いわみぎんざん', '大森', '島根'], food: '出雲そば', desc: '世界遺産・石見銀山に到着！' },
   { id: 'shinji-lake', name: '宍道湖', lat: 35.4500, lng: 132.9667, mode: 'japan', img: 'shinjiLake', aliases: ['しんじこ', '松江', '島根'], food: '七味アユ', desc: '日没の宍道湖・夕日スポットに到着！' },
-  { id: 'korakuen', name: '後楽園', lat: 34.6681, lng: 133.9351, mode: 'japan', img: 'korakuen', aliases: ['岡山後楽園', 'こうらくえん', '岡山'], food: 'きびだんご', desc: '日本三名園・後楽園に到着！' },
+  { id: 'korakuen', name: '後楽園', lat: 34.6681, lng: 133.9351, mode: 'japan', img: 'korakuen', aliases: ['岡山後楽園', '岡山県後楽園', 'こうらくえん', '岡山'], food: 'きびだんご', desc: '日本三名園・後楽園に到着！' },
   { id: 'kibitsu-jinja', name: '吉備津神社', lat: 34.6707, lng: 133.8506, mode: 'japan', img: 'kibitsuShrine', aliases: ['きびつじんじゃ', '岡山'], food: 'きびだんご', desc: '桃太郎伝説の社・吉備津神社に到着！' },
   { id: 'miyajima', name: '宮島', lat: 34.2959, lng: 132.3198, mode: 'japan', img: 'itsukushima', aliases: ['厳島神社', '厳島', 'みやじま', '広島'], food: 'もみじ饅頭', desc: '海上の大鳥居・宮島に到着！' },
   { id: 'kintai-bridge', name: '錦帯橋', lat: 34.1672, lng: 132.1786, mode: 'japan', img: 'kintaiBridge', aliases: ['きんたいきょう', '岩国', '山口'], food: 'ふぐ', desc: '日本三名橋・錦帯橋に到着！' },

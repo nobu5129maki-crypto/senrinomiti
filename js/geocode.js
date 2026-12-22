@@ -1,7 +1,7 @@
 /** 国土地理院・OpenStreetMap による住所・地名・名所検索 */
 
 import { LOCAL_SPOT_MIN_SCORE, searchSpots, spotToPlace, findNearestSpot, matchSpot } from './spots.js';
-import { buildAreaSearchQueries, looksLikeJapaneseArea, searchJapaneseAreaCandidates } from './ja-areas.js';
+import { buildAreaSearchQueries, looksLikeJapaneseArea, searchJapaneseAreaCandidates, stripPrefecturePrefix } from './ja-areas.js';
 import {
   hasNonJapaneseLocalScript,
   looksLikeChineseOnlyName,
@@ -104,8 +104,11 @@ export function searchLocalPlaces(query, mode = 'japan') {
     ? []
     : searchSpots(q, mode, LOCAL_SPOT_MIN_SCORE).map(spotToPlace);
 
-  const merged = [...localAreas];
-  for (const place of localSpots) {
+  const preferSpots = Boolean(stripPrefecturePrefix(q));
+  const primary = preferSpots ? localSpots : localAreas;
+  const secondary = preferSpots ? localAreas : localSpots;
+  const merged = [...primary];
+  for (const place of secondary) {
     const dup = merged.some(
       (p) => p.name === place.name ||
         (Math.abs(p.lat - place.lat) < 0.001 && Math.abs(p.lng - place.lng) < 0.001)

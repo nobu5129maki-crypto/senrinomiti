@@ -10,6 +10,18 @@ function normalizeAreaQuery(q) {
     .replace(/\s+/g, '');
 }
 
+/** 「岡山県後楽園」のように都道府県名が付いた地名から、後ろの地名だけを取り出す */
+export function stripPrefecturePrefix(query) {
+  const s = normalizeAreaQuery(query);
+  if (!s) return '';
+  for (const prefName of Object.keys(PREFECTURES)) {
+    if (s.startsWith(prefName) && s.length > prefName.length + 1) {
+      return s.slice(prefName.length);
+    }
+  }
+  return '';
+}
+
 /** 47都道府県の県庁所在地 */
 export const PREFECTURES = {
   北海道: { id: 'pref-hokkaido', capital: '札幌', lat: 43.0629, lng: 141.3544 },
